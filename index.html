@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENGLISH LANGUAGE — Уровень A1 · Базовый курс</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-layer"></div>
+  <div class="bg-overlay"></div>
+
+  <main class="stage">
+    <!-- Закрытая обложка -->
+    <div class="cover-box" id="coverBox" onclick="openBook()">
+      <img src="Gemini_Generated_Image_a791g8a791g8a791.jpg" alt="ENGLISH LANGUAGE — Уровень A1" />
+    </div>
+
+    <!-- Открытая 3D-книга -->
+    <div class="book-frame" id="bookFrame">
+      <div class="spread" id="spread"></div>
+      <div class="flip-leaf" id="flipLeaf"></div>
+    </div>
+  </main>
+
+  <nav class="controls-bar" aria-label="Навигация по книге">
+    <button class="ctrl-btn" id="prevBtn" type="button" onclick="prevPage()">← Назад</button>
+    <button class="toc-btn" id="tocBtn" type="button" onclick="jumpToSpread(1)">Оглавление</button>
+    <button class="home-btn" id="homeBtn" type="button" onclick="goToStart()">В начало · Cover</button>
+    <button class="ctrl-btn" id="nextBtn" type="button" onclick="nextPage()">Вперёд →</button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
